@@ -40,11 +40,11 @@ options.forEach((option) => {
 })
 
 const showuser = (id) => {
-    choice[0].style.backgroundImage = `url("images/${id}.png")`;
+    choice[0].style.backgroundImage = `url("${id}.png")`;
 }
 
 const showcomputer = (cchoice) => {
-    choice[1].style.backgroundImage = `url("images/${options[cchoice].id}.png")`;
+    choice[1].style.backgroundImage = `url("${options[cchoice].id}.png")`;
 }
 
 const checkWinner = (cchoice, id) => {
